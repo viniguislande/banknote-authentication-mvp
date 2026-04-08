@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autenticação de Cédulas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Autenticação de Cédulas</h1>
+    <p class="subtitle">Insira as métricas da análise da cédula para verificar autenticidade.</p>
+    <form id="predict-form">
+      <div class="field">
+        <label for="variance">Variância</label>
+        <input type="number" id="variance" name="variance" step="any" required placeholder="Ex: 3.62">
+      </div>
+      <div class="field">
+        <label for="skewness">Assimetria (skewness)</label>
+        <input type="number" id="skewness" name="skewness" step="any" required placeholder="Ex: 8.67">
+      </div>
+      <div class="field">
+        <label for="curtosis">Curtose</label>
+        <input type="number" id="curtosis" name="curtosis" step="any" required placeholder="Ex: -2.81">
+      </div>
+      <div class="field">
+        <label for="entropy">Entropia</label>
+        <input type="number" id="entropy" name="entropy" step="any" required placeholder="Ex: -0.45">
+      </div>
+      <button type="submit">Verificar</button>
+    </form>
+    <div id="result" class="result" role="status" aria-live="polite"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
